@@ -7,19 +7,18 @@ a JS-registered agent tool, and an opt-in continuation provider.
 ## Build
 
 ```bash
-cd packages/plugins/externals/global-slot-demo
-bun install --cwd ../..
-bun run build
+pnpm install --frozen-lockfile
+pnpm run build
 ```
 
 The installable archive is written to:
 
 ```text
-packages/plugins/externals/global-slot-demo/release/global-slot-demo-0.1.0.tengenpkg
+release/global-slot-demo-0.1.0.tengenpkg
 ```
 
 The archive contains only runtime files required by the desktop host. Module Federation build metadata remains in `dist/` for diagnostics, but is not included in the zip.
-`@tengen-agent/plugin-vite` creates the archive automatically after `vite build`; no separate packaging script is required.
+`@tengen-agent/plugin-vite` creates the archive automatically after `vp build`; no separate packaging script is required.
 
 ## Install From Renderer DevTools
 
